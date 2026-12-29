@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f6f1">
+  <meta name="description" content="Découvrez les soins naturels Hoda.ma, inspirés des rituels marocains. Livraison partout au Maroc et paiement à la livraison.">
+  <title>Hoda.ma — Soins naturels, beauté authentique</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Un petit rituel pour vous : livraison offerte dès 500 DH</div>
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#accueil" aria-label="Hoda.ma, accueil">
+        <span class="brand-mark"><i data-lucide="flower-2" aria-hidden="true"></i></span>
+        <span>Hoda.ma</span>
+      </a>
+      <button class="menu-toggle icon-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+        <i data-lucide="menu" aria-hidden="true"></i>
+      </button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <label class="search-box">
+          <i data-lucide="search" aria-hidden="true"></i>
+          <input id="search-input" type="search" placeholder="Rechercher…" aria-label="Rechercher un produit">
+          <kbd>/</kbd>
+        </label>
+        <button class="icon-button cart-trigger" type="button" aria-label="Ouvrir le panier, 0 article">
+          <i data-lucide="shopping-bag" aria-hidden="true"></i>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero-image" role="img" aria-label="Ingrédients naturels et soins de beauté"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content container">
+        <span class="eyebrow hero-eyebrow"><span></span> La beauté au naturel, tout simplement</span>
+        <h1>Votre peau mérite<br>un peu de <em>nature.</em></h1>
+        <p>Des soins inspirés des rituels marocains, formulés avec des ingrédients authentiques et beaucoup d’attention.</p>
+        <a class="button button-light" href="#catalogue">Découvrir la collection <i data-lucide="arrow-up-right" aria-hidden="true"></i></a>
+        <div class="hero-note"><span class="note-stars">★★★★★</span> 4,9/5 — aimés par notre communauté</div>
+      </div>
+      <div class="hero-index">01 <span></span> 03</div>
+    </section>
+
+    <section class="intro section-pad" id="apropos">
+      <div class="container intro-inner">
+        <div class="intro-symbol"><i data-lucide="sprout" aria-hidden="true"></i></div>
+        <div>
+          <span class="eyebrow">Prendre soin, autrement</span>
+          <h2>Le meilleur de la nature,<br><em>à portée de main.</em></h2>
+        </div>
+        <p>Nous sélectionnons des ingrédients précieux et des gestes simples pour créer des soins efficaces, doux et sincères. Fabriqué avec amour au Maroc.</p>
+      </div>
+    </section>
+
+    <section class="catalogue section-pad" id="catalogue">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Notre sélection</span>
+            <h2>Les essentiels <em>du moment</em></h2>
+          </div>
+          <p>Des formules qui font du bien à votre peau<br class="desktop-only"> et à votre routine.</p>
+        </div>
+        <div class="catalogue-toolbar">
+          <div class="filter-list" role="group" aria-label="Filtrer les produits">
+            <button class="filter-button is-active" type="button" data-filter="all">Tout voir</button>
+            <button class="filter-button" type="button" data-filter="new">Nouveautés</button>
+            <button class="filter-button" type="button" data-filter="best">Meilleures ventes</button>
+            <button class="filter-button" type="button" data-filter="sale">Promotions</button>
+          </div>
+          <span class="result-count" aria-live="polite"></span>
+        </div>
+        <div class="product-grid" id="product-grid"></div>
+        <p class="empty-state" id="empty-state" hidden>Aucun produit ne correspond à votre recherche.</p>
+      </div>
+    </section>
+
+    <section class="ritual-banner">
+      <div class="ritual-photo" role="img" aria-label="Rituel de soin naturel"></div>
+      <div class="ritual-copy">
+        <span class="eyebrow">Un rituel, une pause, vous</span>
+        <h2>La beauté n’a pas besoin<br>d’en faire <em>trop.</em></h2>
+        <p>Quelques gestes essentiels, des ingrédients que l’on connaît. C’est tout ce qu’il faut pour se sentir bien dans sa peau.</p>
+        <a class="text-link" href="#catalogue">Trouver mon essentiel <i data-lucide="arrow-right" aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+    <section class="benefits section-pad">
+      <div class="container benefit-grid">
+        <article class="benefit">
+          <span class="benefit-icon"><i data-lucide="package-check" aria-hidden="true"></i></span>
+          <div><h3>Livraison rapide</h3><p>Partout au Maroc, en 2 à 4 jours ouvrés.</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit-icon"><i data-lucide="banknote" aria-hidden="true"></i></span>
+          <div><h3>Paiement à la livraison</h3><p>Commandez sereinement, payez à réception.</p></div>
+        </article>
+        <article class="benefit">
+          <span class="benefit-icon"><i data-lucide="message-circle-heart" aria-hidden="true"></i></span>
+          <div><h3>On est là pour vous</h3><p>Une question ? Notre équipe vous répond avec plaisir.</p></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand-light" href="#accueil">
+          <span class="brand-mark"><i data-lucide="flower-2" aria-hidden="true"></i></span>
+          <span>Hoda.ma</span>
+        </a>
+        <p>La nature prend soin de vous.<br>À nous de la laisser faire.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i data-lucide="camera" aria-hidden="true"></i></a>
+          <a href="#" aria-label="Facebook"><i data-lucide="users-round" aria-hidden="true"></i></a>
+          <a href="mailto:bonjour@hoda.ma" aria-label="Nous écrire"><i data-lucide="mail" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Explorer</h3>
+        <a href="#catalogue">Tous les produits</a>
+        <a href="#catalogue" data-footer-filter="best">Nos best-sellers</a>
+        <a href="#apropos">Notre histoire</a>
+        <a href="#contact">Nous contacter</a>
+      </div>
+      <div class="footer-links">
+        <h3>Besoin d’aide ?</h3>
+        <a href="#contact">Livraison & retours</a>
+        <a href="#contact">Questions fréquentes</a>
+        <a href="mailto:bonjour@hoda.ma">bonjour@hoda.ma</a>
+        <span>Du lundi au vendredi, 9h–17h</span>
+      </div>
+      <div class="newsletter">
+        <h3>Un peu de douceur dans votre boîte mail</h3>
+        <p>Nos nouveautés et conseils, sans jamais en faire trop.</p>
+        <form id="newsletter-form" class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Votre adresse e-mail</label>
+          <input id="newsletter-email" type="email" placeholder="Votre adresse e-mail" required>
+          <button type="submit" aria-label="S’inscrire à la newsletter"><i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        </form>
+        <p class="newsletter-message" id="newsletter-message" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="footer-bottom container">
+      <span>© 2026 Hoda.ma. Fait avec soin au Maroc.</span>
+      <div><a href="#contact">Confidentialité</a><a href="#contact">Conditions générales</a></div>
+      <span class="currency-note">Prix en dirhams marocains (DH)</span>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Votre panier" aria-hidden="true" inert>
+    <div class="drawer-header">
+      <div><span class="eyebrow">Votre sélection</span><h2>Mon panier <span id="drawer-count">(0)</span></h2></div>
+      <button class="icon-button close-cart" type="button" aria-label="Fermer le panier"><i data-lucide="x" aria-hidden="true"></i></button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-empty" id="cart-empty"><i data-lucide="shopping-basket" aria-hidden="true"></i><h3>Votre panier est encore vide</h3><p>Quelques essentiels naturels vous attendent.</p><button class="button button-outline continue-shopping" type="button">Découvrir les soins</button></div>
+    <div class="cart-summary" id="cart-summary">
+      <div class="subtotal-row"><span>Sous-total</span><strong id="cart-subtotal">0 DH</strong></div>
+      <p>Livraison calculée lors de la confirmation de commande.</p>
+      <div class="total-row"><span>Total</span><strong id="cart-total">0 DH</strong></div>
+      <button class="button button-dark checkout-trigger" type="button">Commander <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+      <span class="secure-note"><i data-lucide="shield-check" aria-hidden="true"></i> Paiement à la livraison, en toute simplicité</span>
+    </div>
+  </aside>
+
+  <section class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-product-name" aria-hidden="true" inert>
+    <button class="modal-close icon-button" type="button" aria-label="Fermer la fiche produit"><i data-lucide="x" aria-hidden="true"></i></button>
+    <div class="product-modal-content" id="product-modal-content"></div>
+  </section>
+
+  <section class="modal checkout-modal" id="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkout-title" aria-hidden="true" inert>
+    <button class="checkout-close modal-close icon-button" type="button" aria-label="Fermer le formulaire"><i data-lucide="x" aria-hidden="true"></i></button>
+    <div class="checkout-content">
+      <span class="eyebrow">Presque à vous</span>
+      <h2 id="checkout-title">Finaliser ma commande</h2>
+      <p class="checkout-intro">Laissez-nous vos coordonnées. Vous réglerez à la réception de votre colis.</p>
+      <form id="checkout-form">
+        <label for="customer-name">Nom complet</label>
+        <input id="customer-name" name="name" autocomplete="name" placeholder="Ex. Salma El Amrani" required>
+        <label for="customer-phone">Téléphone</label>
+        <input id="customer-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="0612345678" pattern="[0-9]{9,15}" required>
+        <label for="customer-address">Adresse de livraison</label>
+        <textarea id="customer-address" name="address" autocomplete="street-address" rows="3" placeholder="Adresse, ville, code postal" required></textarea>
+        <div class="payment-choice"><i data-lucide="banknote" aria-hidden="true"></i><span><strong>Paiement à la livraison</strong><small>Payez en espèces à la réception</small></span><i data-lucide="check-circle-2" aria-hidden="true"></i></div>
+        <div class="checkout-total"><span>Total de la commande</span><strong id="checkout-total">0 DH</strong></div>
+        <button class="button button-dark" type="submit">Confirmer ma commande <i data-lucide="arrow-right" aria-hidden="true"></i></button>
+      </form>
+      <div class="order-success" id="order-success" role="status" hidden>
+        <span><i data-lucide="check" aria-hidden="true"></i></span>
+        <h3>Merci pour votre commande !</h3>
+        <p>Votre demande est bien enregistrée. Notre équipe vous contactera pour confirmer la livraison.</p>
+        <button class="button button-dark success-close" type="button">Continuer mes achats</button>
+      </div>
+    </div>
+  </section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
